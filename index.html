@@ -52,7 +52,7 @@ select{border:1px solid #5f8572;border-radius:10px;padding:11px 9px;font:inherit
 <body>
 <main>
 <header class="banner">
- <p class="kicker" id="kicker">Optional phone practice</p>
+ <p class="kicker" id="kicker">Flashcards</p>
  <h1 lang="es" id="lesson-title">Flashcards</h1>
  <p id="summary">One card at a time</p>
 </header>
@@ -102,7 +102,7 @@ function start(){
  if(!L||!Array.isArray(L.cards)||!L.cards.length){fail();return;}
  cards=L.cards;
  document.title=`${L.label} Spanish Flashcards: ${L.title}`;
- $('kicker').textContent=`${L.label} · Optional phone practice`;
+ $('kicker').textContent=`${L.label} · Flashcards`;
  $('lesson-title').textContent=L.title;
  $('summary').textContent=`One card at a time · ${cards.length} essential expressions`;
  const cats=[...new Set(cards.map(c=>c.cat))];

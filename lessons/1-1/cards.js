@@ -12,6 +12,7 @@ window.LESSON = {
     { es: "Mucho gusto", en: "Nice to meet you", cat: "Introductions", audio: "mucho-gusto.mp3" },
     { es: "Igualmente", en: "Likewise", cat: "Introductions", audio: "igualmente.mp3" },
     { es: "¿Cómo estás?", en: "How are you? (informal)", cat: "How are you?", audio: "como-estas.mp3" },
+    { es: "¿Qué tal?", en: "How's it going?", cat: "How are you?", audio: "que-tal.mp3" },
     { es: "Estoy bien", en: "I'm fine", cat: "How are you?", audio: "estoy-bien.mp3" },
     { es: "Muy bien", en: "Very well", cat: "How are you?", audio: "muy-bien.mp3" },
     { es: "Bien, gracias", en: "Well, thanks", cat: "How are you?", audio: "bien-gracias.mp3" },

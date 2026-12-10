@@ -17,7 +17,7 @@ window.LESSON = {
     { es: "ele", en: "the letter L", cat: "Letters J to R (includes Ñ)", audio: "letra-l.mp3" },
     { es: "eme", en: "the letter M", cat: "Letters J to R (includes Ñ)", audio: "letra-m.mp3" },
     { es: "ene", en: "the letter N", cat: "Letters J to R (includes Ñ)", audio: "letra-n.mp3" },
-    { es: "eñe", en: "the letter Ñ", cat: "Letters J to R (includes Ñ)", audio: "letra-enye.mp3" },
+    { es: "eñe", en: "the letter N with a tilde", cat: "Letters J to R (includes Ñ)", audio: "letra-enye.mp3" },
     { es: "o", en: "the letter O", cat: "Letters J to R (includes Ñ)", audio: "letra-o.mp3" },
     { es: "pe", en: "the letter P", cat: "Letters J to R (includes Ñ)", audio: "letra-p.mp3" },
     { es: "cu", en: "the letter Q", cat: "Letters J to R (includes Ñ)", audio: "letra-q.mp3" },
@@ -34,5 +34,6 @@ window.LESSON = {
     { es: "¿Cómo se escribe tu apellido?", en: "How do you spell your surname?", cat: "Spelling expressions", audio: "como-se-escribe-tu-apellido.mp3" },
     { es: "Se escribe…", en: "It's spelled…", cat: "Spelling expressions", audio: "se-escribe.mp3" },
     { es: "Otra vez, por favor.", en: "Again, please.", cat: "Spelling expressions", audio: "otra-vez.mp3" },
+    { es: "De nada.", en: "You're welcome.", cat: "Spelling expressions", audio: "de-nada.mp3" },
   ]
 };

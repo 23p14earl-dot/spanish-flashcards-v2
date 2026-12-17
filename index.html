@@ -78,7 +78,7 @@ select{border:1px solid #5f8572;border-radius:10px;padding:11px 9px;font:inherit
 <section class="credits" aria-labelledby="credits-h">
  <h2 id="credits-h">Credits</h2>
  <ul>
-  <li>Audio generated with Google AI Studio; scripts by Steven Sheppard.</li>
+  <li id="audio-credit">Audio generated with Microsoft Azure AI Speech; scripts by Steven Sheppard.</li>
   <li>Flashcards drafted with ChatGPT and Claude; content and editing by Steven Sheppard.</li>
  </ul>
 </section>
@@ -104,6 +104,7 @@ function start(){
  document.title=`${L.label} Spanish Flashcards: ${L.title}`;
  $('kicker').textContent=`${L.label} · Flashcards`;
  $('lesson-title').textContent=L.title;
+ if(typeof L.audioCredit==='string'&&L.audioCredit)$('audio-credit').textContent=L.audioCredit;
  $('summary').textContent=`One card at a time · ${cards.length} essential expressions`;
  const cats=[...new Set(cards.map(c=>c.cat))];
  const opt=(v,t)=>{const o=document.createElement('option');o.value=v;o.textContent=t;category.appendChild(o);};
@@ -140,6 +141,7 @@ function reveal(){
  state.shown=!state.shown;
  prompt.textContent=state.shown?(direction.value==='es'?item.en:item.es):(direction.value==='es'?item.es:item.en);
  prompt.lang=state.shown?(direction.value==='es'?'en':'es'):(direction.value==='es'?'es':'en');
+ $('card-kind').textContent=prompt.lang==='es'?'Spanish':'English';
  hint.textContent=state.shown?'Show front':'Reveal answer';
  flip.classList.toggle('revealed',state.shown);
  announce(state.shown?'Answer: ':'Card front: ',prompt.textContent,prompt.lang);

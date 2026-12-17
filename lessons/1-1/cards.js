@@ -2,6 +2,7 @@
 window.LESSON = {
   label: "Lesson 1.1",
   title: "¡Hola! Mucho gusto.",
+  audioCredit: "Audio generated with Microsoft Azure AI Speech; scripts by Steven Sheppard.",
   cards: [
     { es: "¡Hola!", en: "Hello!", cat: "Greetings", audio: "hola.mp3" },
     { es: "Buenos días", en: "Good morning", cat: "Greetings", audio: "buenos-dias.mp3" },

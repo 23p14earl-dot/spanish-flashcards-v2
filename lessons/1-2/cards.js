@@ -2,6 +2,7 @@
 window.LESSON = {
   label: "Lesson 1.2",
   title: "El abecedario: ¿Cómo se escribe?",
+  audioCredit: "Audio generated with Microsoft Azure AI Speech; scripts by Steven Sheppard.",
   cards: [
     { es: "a", en: "the letter A", cat: "Letters A to I", audio: "letra-a.mp3" },
     { es: "be", en: "the letter B", cat: "Letters A to I", audio: "letra-b.mp3" },
